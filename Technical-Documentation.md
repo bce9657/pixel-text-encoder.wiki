@@ -1,16 +1,14 @@
-# Technical Documentation
-
-## 1. Project Overview
+# 1. Project Overview
 
 In digital video and photography, the $Y'C_BC_R$ is a color space used as part of the color image/video pipeline. $Y'C_BC_R$ is based on RGB primaries. $Y'$ is the luma componant (luminosity), and $C_B$ and $C_R$ are the blue-difference and red-difference chroma componants.
 
-## 2. Data Representation
+# 2. Data Representation
 
 
-### 2.1 Text Encoding
-### 2.2 ASCII
-### 2.3 UTF-8
-### 2.4 Binary Representation
+## 2.1 Text Encoding
+## 2.2 ASCII
+## 2.3 UTF-8
+## 2.4 Binary Representation
 
 <u>**Format Indicators**</u>
 
@@ -22,9 +20,9 @@ In digital video and photography, the $Y'C_BC_R$ is a color space used as part o
 
 
 
-## 3. Colour Encoding
+# 3. Colour Encoding
 
-### 3.1 RGB
+## 3.1 RGB
 A pixel is represented by three values: **R**ed** B**blue** G**reen. Each channel commonly has values ranging from 0-255.
 
 For example:
@@ -43,7 +41,7 @@ With a 8-bit RGB values, there are $256^3=16,777,216$ possible colours. RGB is u
 Human vision relies more on luminance differences than chromatic ones, which is why $Y'C_BC_R$ colour space has been chosen as a basis for the encoding. $Y'C_BC_R$ is still based on RGB primaries ($C_BC_R$ values), but it also accounts for luminance ($Y'$)
 
 
-### 3.2 Luma
+## 3.2 Luma
 
 There are three different ways to describe luminosity:
 
@@ -59,35 +57,35 @@ Brightness is the perceived luminosity of an oberserver. It is subjective, and i
 **3. Luma**
 
 
-### 3.3 Chroma
-### 3.4 $Y`UV$
+## 3.3 Chroma
+## 3.4 $Y`UV$
 
 The term YUV 
 
-### 3.4 $Y'P_bP_r$
-### 3.5 $Y'C_BC_R$
-### 3.6 ITU-R BT.601 conversion
+## 3.4 $Y'P_bP_r$
+## 3.5 $Y'C_BC_R$
+## 3.6 ITU-R BT.601 conversion
 
 
-## 4. Mathematical Foudnations
+# 4. Mathematical Foudnations
 
-### 4.1 RGB to $Y'C_BC_R$
-### 4.2 $Y'C_BC_R$ to RGB
-### 4.3 Quantization
-
-
-
-## 5. Pixel Grid
-
-### 5.1 Pixel Structure
-### 5.2 Data Mapping
-### 5.3 Grid Dimensions
-### 5.4 Pixel Ordering
+## 4.1 RGB to $Y'C_BC_R$
+## 4.2 $Y'C_BC_R$ to RGB
+## 4.3 Quantization
 
 
-## 6. Implementation
 
-### 6.1 File Reading
-### 6.2 Encoding
-### 6.3 Output Generation
-### 6.x Makefile 
+# 5. Pixel Grid
+
+## 5.1 Pixel Structure
+## 5.2 Data Mapping
+## 5.3 Grid Dimensions
+## 5.4 Pixel Ordering
+
+
+# 6. Implementation
+
+## 6.1 File Reading
+## 6.2 Encoding
+## 6.3 Output Generation
+## 6.x Makefile 
