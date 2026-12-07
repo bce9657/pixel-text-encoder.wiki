@@ -15,7 +15,7 @@
 - [GeeksForGeeks - "C program to write an image in PGM format"](https://www.geeksforgeeks.org/c/c-program-to-write-an-image-in-pgm-format/)
 - [Wikipedia - "Magic number (programming)"](https://en.wikipedia.org/wiki/Magic_number_(programming)#Format_indicator)
 - [w3schools - "C Multidimensional Arrays"](https://www.w3schools.com/c/c_arrays_multi.php)
-- [mir - "What is $YC_BC_R$"](https://www.mir.com/DMG/ycbcr.html)
+- [mir - "What is YCbCr"](https://www.mir.com/DMG/ycbcr.html)
 
 # Image Resources
 
