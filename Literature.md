@@ -14,7 +14,8 @@
 - [StackOverflow - "In C, how should I read a text file and print strings out"](https://stackoverflow.com/questions/3463426/in-c-how-should-i-read-a-text-file-and-print-all-strings)
 - [GeeksForGeeks - "C program to write an image in PGM format"](https://www.geeksforgeeks.org/c/c-program-to-write-an-image-in-pgm-format/)
 - [Wikipedia - "Magic number (programming)"](https://en.wikipedia.org/wiki/Magic_number_(programming)#Format_indicator)
-
+- [w3schools - "C Multidimensional Arrays"](https://www.w3schools.com/c/c_arrays_multi.php)
+- [mir - "What is $YC_BC_R$"](https://www.mir.com/DMG/ycbcr.html)
 
 # Image Resources
 
