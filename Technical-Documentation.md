@@ -23,7 +23,7 @@ In digital video and photography, the $Y'C_BC_R$ is a color space used as part o
 # 3. Colour Encoding
 
 ## 3.1 RGB
-A pixel is represented by three values: **R**ed** B**blue** G**reen. Each channel commonly has values ranging from 0-255.
+A pixel is represented by three values: **R**ed**B**blue** G**reen. Each channel commonly has values ranging from 0-255.
 
 For example:
 
