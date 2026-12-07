@@ -16,6 +16,7 @@
 - [Wikipedia - "Magic number (programming)"](https://en.wikipedia.org/wiki/Magic_number_(programming)#Format_indicator)
 - [w3schools - "C Multidimensional Arrays"](https://www.w3schools.com/c/c_arrays_multi.php)
 - [mir - "What is YCbCr"](https://www.mir.com/DMG/ycbcr.html)
+- [File signature](https://filesignature.org/)
 
 # Image Resources
 
