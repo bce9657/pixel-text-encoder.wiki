@@ -12,11 +12,11 @@ In digital video and photography, the $Y'C_BC_R$ is a color space used as part o
 
 <u>**Format Indicators**</u>
 
-|Extension|Hex-Signature|ISO/IEC 8859-1|
+|Extension|Magic Bytes|ISO/IEC 8859-1|
 |---|---|---|
-|PDF|`25 50 44 47`|"%PDF"|
+|PDF|`25 50 44 46 2D`|"%PDF-"|
 |txt (UTF-8)|`EF BB BF`|"ï»¿"|
-|PNG|`89 50 4E 47 0D 0A 1A 0A`|"211PNG\r\n\032\n" <--- **Maybe?**|
+|PNG|`89 50 4E 47 0D 0A 1A 0A`|"‰PNG" <--- **Maybe?**|
 
 
 
